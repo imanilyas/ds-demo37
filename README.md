@@ -1,3 +1,4 @@
 # ds-demo37
 This is my second Git repository.
-Author - Iman Ilyas 
+Author - Iman Ilyas (student)
+
